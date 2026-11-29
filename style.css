@@ -1,0 +1,13 @@
+:root { --bg: #f7f7fb; --card: #fff; --text: #222; --accent: #6c5ce7; }
+body.dark { --bg: #14141c; --card: #1f1f2b; --text: #eee; --accent: #a29bfe; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .3s; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; max-width: 900px; margin: 1rem auto; padding: 0 1rem; }
+.plan { background: var(--card); border-radius: 14px; padding: 1.5rem; text-align: center; border: 2px solid transparent; }
+.plan.featured { border-color: var(--accent); transform: scale(1.04); }
+.price { font-size: 2.4rem; font-weight: 700; margin: .5rem 0; }
+.price span { font-size: 1rem; font-weight: 400; opacity: .6; }
+ul { list-style: none; padding: 0; line-height: 2; }
+.plan a { display: inline-block; padding: .6rem 1.4rem; border-radius: 24px; background: var(--accent); color: white; text-decoration: none; }
+.note { text-align: center; font-size: .85rem; opacity: .6; }
+@media (max-width: 600px) { .plan.featured { transform: none; } }
